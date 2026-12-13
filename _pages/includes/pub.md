@@ -146,9 +146,13 @@ Kaiyu Li\*, Jiawei Jiang\*, ..., **Ziyuan Liu\***, Yuantao Gu, ..., Xiangyong Ca
 </div>
 
 ## Others
-- **[LLM]** [Rectified Looped Transformer](https://arxiv.org/abs/2611.16265), Musheng Li, Jiawei Zhang, **Ziyuan Liu**, Yuantao Gu. arXiv 2026. [PDF](https://arxiv.org/pdf/2611.16265) | [Blog](https://mushengli.dev/blogs/rectified-looped-transformer/) | [WeChat Post](https://mp.weixin.qq.com/s/6rRE7-NN7P4iZFBvOBuP4w) \\
+- **[LLM]** [Rectified Looped Transformer](https://arxiv.org/abs/2611.16265), Musheng Li, Jiawei Zhang, **Ziyuan Liu**, Yuantao Gu. arXiv 2026. \\
   We interpolate between each loop’s input and output to stabilize hidden states without adding trainable parameters or extra passes through the shared block.
-- **[Diffusion Model]** [Manifold-Constrained Noise Optimization for Diverse Diffusion Sampling](https://arxiv.org/abs/2607.23937), Qitan Shi, Cheng Jin, **Ziyuan Liu**, Yuantao Gu. arXiv 2026.
-- **[Diffusion Model]** [Stage-wise Distortion-Perception Traversal in Zero-shot Inverse Problems with Diffusion Models](https://arxiv.org/abs/2605.28711), Jiawei Zhang, **Ziyuan Liu**, ..., Yuantao Gu. ICML 2026.
-- **[Diffusion Model]** [Improving Diffusion-based Inverse Algorithms under Few-Step Constraint via Learnable Linear Extrapolation](https://arxiv.org/pdf/2503.10103), Jiawei Zhang, **Ziyuan Liu**, ..., Yuantao Gu. NeurIPS 2025.
-- **[Knowledge Distillation]** [S3AT: Self-Paced, Self-Distilled, and Self-Finetuned Adversarial Training for Robust Automatic Modulation Recognition](https://ieeexplore.ieee.org/abstract/document/11298184/), Wenyu Wang, Zhu Lei, **Ziyuan Liu**, ... . TCCN 2025.
+- **[Diffusion Model]** [Manifold-Constrained Noise Optimization for Diverse Diffusion Sampling](https://arxiv.org/abs/2607.23937), Qitan Shi, Cheng Jin, **Ziyuan Liu**, Yuantao Gu. arXiv 2026. \\
+  We optimize only the low-frequency components of the initial noise to generate more diverse images from the same prompt while preserving image quality.
+- **[Diffusion Model]** [Stage-wise Distortion-Perception Traversal in Zero-shot Inverse Problems with Diffusion Models](https://arxiv.org/abs/2605.28711), Jiawei Zhang, **Ziyuan Liu**, ..., Yuantao Gu. ICML 2026. \\
+  We start with a low-distortion reconstruction, then add noise back and sample from the posterior to control the trade-off between fidelity and perceptual quality.
+- **[Diffusion Model]** [Improving Diffusion-based Inverse Algorithms under Few-Step Constraint via Learnable Linear Extrapolation](https://arxiv.org/pdf/2503.10103), Jiawei Zhang, **Ziyuan Liu**, ..., Yuantao Gu. NeurIPS 2025. \\
+  We learn how to weight current and past estimates to improve image reconstruction with just a few denoising steps.
+- **[Knowledge Distillation]** [S3AT: Self-Paced, Self-Distilled, and Self-Finetuned Adversarial Training for Robust Automatic Modulation Recognition](https://ieeexplore.ieee.org/abstract/document/11298184/), Wenyu Wang, Zhu Lei, **Ziyuan Liu**, ... . TCCN 2025. \\
+  We gradually increase the strength of adversarial perturbations and use earlier model checkpoints as teachers to make modulation recognition more robust.
