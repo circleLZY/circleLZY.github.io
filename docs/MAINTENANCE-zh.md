@@ -43,7 +43,9 @@
 
 ## 引用数据与外部服务
 
-`.github/workflows/google_scholar_crawler.yaml` 在推送 `main` 后及每天 08:00 UTC（北京时间 16:00）计划运行，也支持在 Actions 页面手动运行，实际启动时间可能延迟。使用 Python 3.12，脚本读取仓库 Secret `GOOGLE_SCHOLAR_ID`，调用 `google_scholar_crawler/main.py`，将 JSON 写入 `google-scholar-stats` 分支。工作流显式配置写入权限及机器人提交身份，按顺序运行，保留数据分支提交历史；抓取或校验失败时不会发布数据。
+总引用数由站点所有者提供。收到新数字后，在 `google-scholar-stats` 分支同步修改 `gs_data.json` 的 `citedby`（整数）和 `gs_data_shieldsio.json` 的 `message`（数字字符串），提交并推送该分支，再核对线上徽章。
+
+`.github/workflows/google_scholar_crawler.yaml` 仅支持手动触发。需要重新抓取完整统计时，可在 GitHub Actions 中手动运行 `Get Citation Data`。脚本使用 Python 3.12，读取仓库 Secret `GOOGLE_SCHOLAR_ID`，调用 `google_scholar_crawler/main.py`，校验通过后将 JSON 写入 `google-scholar-stats` 分支。
 
 `_includes/fetch_google_scholar_stats.html` 从 jsDelivr 或 GitHub Raw 读取 JSON，只在页面存在引用数元素时发起请求。总引用数元素为 `id="total_cit"`；单篇引用数示例：
 
@@ -51,7 +53,7 @@
 <span class="show_paper_citations" data="SCHOLAR_ID:PUBLICATION_ID"></span>
 ```
 
-论文区已启用 Google Scholar 总引用数徽章，点击可进入作者主页。Shields.io 读取数据分支的 `gs_data_shieldsio.json`，直接使用 Google Scholar 返回的总引用数，不累加单篇引用数。徽章直接从 GitHub Raw 读取，避免额外的 jsDelivr 缓存层；Shields.io 和浏览器仍可能有数分钟缓存。当前正文未启用上述 JS 引用数元素。GitHub Stars badge 为另一张独立的 Shields.io 图片。
+论文区已启用 Google Scholar 总引用数徽章，点击可进入作者主页。Shields.io 通过 GitHub Raw 读取数据分支的 `gs_data_shieldsio.json`，显示其中的总引用数。Shields.io 和浏览器可能有数分钟缓存。当前正文未启用上述 JS 引用数元素。GitHub Stars badge 为另一张独立的 Shields.io 图片。
 
 爬虫保留 `scholarly==1.5.1`，并固定兼容依赖 `bibtexparser==1.4.4`。不要直接升级到 bibtexparser 2.x：它移除了 scholarly 依赖的 `bibtexparser.bibdatabase` 模块。更新依赖时需实际检查 scholarly 导入和数据抓取。
 
