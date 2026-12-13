@@ -146,6 +146,8 @@ Kaiyu Li\*, Jiawei Jiang\*, ..., **Ziyuan Liu\***, Yuantao Gu, ..., Xiangyong Ca
 </div>
 
 ## Others
+- **[LLM]** [Rectified Looped Transformer](https://arxiv.org/abs/2611.16265), Musheng Li, Jiawei Zhang, **Ziyuan Liu**, Yuantao Gu. arXiv 2026. [PDF](https://arxiv.org/pdf/2611.16265) | [Blog](https://mushengli.dev/blogs/rectified-looped-transformer/) | [WeChat Post](https://mp.weixin.qq.com/s/6rRE7-NN7P4iZFBvOBuP4w) \\
+  We interpolate between each loop’s input and output to stabilize hidden states without adding trainable parameters or extra passes through the shared block.
 - **[Diffusion Model]** [Manifold-Constrained Noise Optimization for Diverse Diffusion Sampling](https://arxiv.org/abs/2607.23937), Qitan Shi, Cheng Jin, **Ziyuan Liu**, Yuantao Gu. arXiv 2026.
 - **[Diffusion Model]** [Stage-wise Distortion-Perception Traversal in Zero-shot Inverse Problems with Diffusion Models](https://arxiv.org/abs/2605.28711), Jiawei Zhang, **Ziyuan Liu**, ..., Yuantao Gu. ICML 2026.
 - **[Diffusion Model]** [Improving Diffusion-based Inverse Algorithms under Few-Step Constraint via Learnable Linear Extrapolation](https://arxiv.org/pdf/2503.10103), Jiawei Zhang, **Ziyuan Liu**, ..., Yuantao Gu. NeurIPS 2025.
