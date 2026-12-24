@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-23T15:50:50+00:00",
+  "updated": "2026-12-24T15:44:58+00:00",
   "metric": "downloadsAllTime",
   "groups": {
     "iris": {
-      "total": 3285,
+      "total": 3292,
       "models": {
-        "AllSpark-Research/Iris-mini": 2127,
-        "AllSpark-Research/Iris-pro": 1158
+        "AllSpark-Research/Iris-mini": 2130,
+        "AllSpark-Research/Iris-pro": 1162
       }
     },
     "mirothinker-v1": {
-      "total": 8730,
+      "total": 8753,
       "models": {
-        "miromind-ai/MiroThinker-v1.0-8B": 3706,
-        "miromind-ai/MiroThinker-v1.0-30B": 4319,
-        "miromind-ai/MiroThinker-v1.0-72B": 705
+        "miromind-ai/MiroThinker-v1.0-8B": 3723,
+        "miromind-ai/MiroThinker-v1.0-30B": 4321,
+        "miromind-ai/MiroThinker-v1.0-72B": 709
       }
     }
   }
