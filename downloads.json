@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:50:35+00:00",
+  "updated": "2026-12-31T16:29:42+00:00",
   "metric": "downloadsAllTime",
   "groups": {
     "iris": {
@@ -10,11 +10,11 @@
       }
     },
     "mirothinker-v1": {
-      "total": 8951,
+      "total": 8989,
       "models": {
-        "miromind-ai/MiroThinker-v1.0-8B": 3869,
-        "miromind-ai/MiroThinker-v1.0-30B": 4355,
-        "miromind-ai/MiroThinker-v1.0-72B": 727
+        "miromind-ai/MiroThinker-v1.0-8B": 3889,
+        "miromind-ai/MiroThinker-v1.0-30B": 4358,
+        "miromind-ai/MiroThinker-v1.0-72B": 742
       }
     }
   }
